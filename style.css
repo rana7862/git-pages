@@ -1,0 +1,58 @@
+
+ body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #0072ff, #00c6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.company-card {
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.company-logo {
+    max-width: 200px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #0072ff;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-style: italic;
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.visit-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #0072ff;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.visit-btn:hover {
+    background-color: #005ec4;
+}
+
